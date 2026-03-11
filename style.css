@@ -1,0 +1,83 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f4f6fb;
+text-align:center;
+}
+
+header{
+background:#5f4bff;
+color:white;
+padding:40px 20px;
+}
+
+header h1{
+font-size:40px;
+}
+
+.search-box{
+margin-top:40px;
+}
+
+.search-box input{
+width:300px;
+padding:12px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+.search-box button{
+padding:12px 20px;
+background:#5f4bff;
+border:none;
+color:white;
+border-radius:8px;
+cursor:pointer;
+margin-left:10px;
+}
+
+.search-box button:hover{
+background:#4835e0;
+}
+
+.results{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:50px;
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:white;
+width:200px;
+padding:30px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h2{
+font-size:18px;
+color:#333;
+margin-bottom:10px;
+}
+
+.card p{
+font-size:28px;
+font-weight:bold;
+color:#5f4bff;
+}
+
+footer{
+margin-top:50px;
+padding:20px;
+background:#222;
+color:white;
+}
